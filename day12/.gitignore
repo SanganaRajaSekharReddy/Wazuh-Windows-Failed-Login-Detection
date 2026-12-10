@@ -1,0 +1,7 @@
+*.log
+*.evtx
+.env
+*.pem
+*.key
+archives.json
+alerts.json
